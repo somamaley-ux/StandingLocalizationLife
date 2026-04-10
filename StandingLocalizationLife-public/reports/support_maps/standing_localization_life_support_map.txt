@@ -1,0 +1,75 @@
+Standing Localization and Life Support Map
+
+Date: 2026-04-10
+
+Primary statement source
+------------------------
+
+Canonical manuscript source:
+
+- `papers/standing_localization_life/main.tex`
+
+Lean support surface
+--------------------
+
+Primary Lean module:
+
+- `MaleyLean/Papers/StandingLocalizationLife/PaperStatements.lean`
+
+Audit artifacts:
+
+- `Checks/Axiom/StandingLocalizationLifeAxiomCheck.lean`
+- `reports/audits/standing_localization_life_axiom_audit.txt`
+
+Theorem correspondence
+----------------------
+
+Localization constraint
+
+- manuscript lemma:
+  "Non-Standing of Globally Coordinated Regimes"
+- Lean witness:
+  `MaleyLean.PaperNonStandingOfGloballyCoordinatedRegimesStatement`
+
+Persistence and regulation
+
+- manuscript section / lemma family:
+  persistence under perturbation
+  internal regulation
+  minimal life equivalence
+- Lean witnesses:
+  `MaleyLean.PaperPersistenceUnderPerturbationForcesInternalRegulationStatement`
+  `MaleyLean.PaperMinimalLifeEquivalenceStatement`
+  `MaleyLean.PaperLocalizedViabilityForcesMinimalLifeStatement`
+
+Central theorem
+
+- manuscript theorem:
+  "Conditional Inevitability of Life-Like Structures"
+- Lean witness:
+  `MaleyLean.PaperConditionalInevitabilityOfLifeStatement`
+
+Admitted existence form
+
+- manuscript conclusion:
+  standing-supporting physical regimes must admit life-like structures
+- Lean witness:
+  `MaleyLean.PaperStandingLocalizationAdmitsLifeLikeStructuresStatement`
+
+Verified core bundle
+--------------------
+
+- Lean witness:
+  `MaleyLean.PaperStandingLocalizationVerifiedCoreStatement`
+
+Coverage note
+-------------
+
+This Lean layer certifies the current manuscript-facing structural spine with
+explicit hypotheses and no hidden axioms.
+
+It does not yet claim a full internalization of:
+
+- low-level localization physics
+- perturbation dynamics in detail
+- biological or chemical realization conditions
